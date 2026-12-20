@@ -106,13 +106,19 @@ function renderCards(entries, query = '') {
     });
 }
 
+function buildSearchRegex(query, flags = 'i') {
+    const escapedQuery = query.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+    // Match whole token boundaries relative to ASCII letters/digits so hyphens/punctuation (e.g., ant-, -able) work
+    return new RegExp(`(^|[^a-zA-Z0-9])(${escapedQuery})(?=$|[^a-zA-Z0-9])`, flags);
+}
+
 function highlightText(text, query) {
     if (!query) return text;
-    // escape regex chars
-    const escapedQuery = query.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-    // Use word boundaries \b to only highlight exact whole words
-    const regex = new RegExp(`\\b(${escapedQuery})\\b`, 'gi');
-    return text.replace(regex, '<span class="highlight">$1</span>');
+    const regex = buildSearchRegex(query, 'gi');
+    return text.split(/(<[^>]+>)/g).map((part, idx) => {
+        if (idx % 2 === 1) return part; // Keep HTML tags untouched
+        return part.replace(regex, '$1<span class="highlight">$2</span>');
+    }).join('');
 }
 
 function handleSearch() {
@@ -123,14 +129,10 @@ function handleSearch() {
         return;
     }
     
-    // Filter entries
-    // escape regex chars for the query
-    const escapedQuery = query.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
-    // Use \b to ensure we match whole words only, not partial words
-    const queryRegex = new RegExp(`\\b${escapedQuery}\\b`, 'i');
+    const queryRegex = buildSearchRegex(query, 'i');
     
     const filtered = allEntries.filter(entry => {
-        // Check if query exists ONLY as a whole word in the English cell
+        // Check if query exists as a whole word/token in the English cell
         // We use english_plain because english now contains HTML tags
         return entry.pairs.some(p => queryRegex.test(p.english_plain || p.english));
     });

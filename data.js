@@ -952,9 +952,22 @@ const dictionaryData = [
         "english_plain": "ahead"
       }
     ],
-    "decoding": "a-head  קדקוד<br><strong>קד</strong>קוד  <span style=\"font-size: 1.17em;\"><strong>h</strong></span>ea<span style=\"font-size: 1.17em;\"><strong>d</strong></span>     ה/ח/כ",
-    "expansion": "a - תחילית שתרגומה ב<br><strong>h</strong>ea<strong>d</strong> = ראש , מקורו ממילה <strong>קד</strong>קוד ,  ה/ח/כ.<br>ראש, קדקוד<br>תתבוננו על הדמיון המופלא של המילים. וכי האנגלים הקדומים דיברו עברית.",
+    "decoding": "a-head  קדקוד",
+    "expansion": "a - תחילית שתרגומה ב<br><strong>h</strong>ea<strong>d</strong> = ראש , מקורו ממילה <strong>קד</strong>קוד ,  ה/ח/כ.",
     "beginner": "<strong>מבנה המילה והשורש:</strong><br>המילה מורכבת מ-a (ב) ו-head (ראש). המילה head קרובה למילה העברית 'קודקוד' (בחילופי ה/ח/כ).<br><strong>התפתחות המשמעות:</strong><br>מי שנמצא בראש המחנה או בראש התהליך נמצא למעשה לפני כולם, ולכן ahead משמעותו קדימה או לפני."
+  },
+  {
+    "id": 1422,
+    "pairs": [
+      {
+        "translation": "ראש, קדקוד",
+        "english": "head",
+        "english_plain": "head"
+      }
+    ],
+    "decoding": "<strong>קד</strong>קוד  <span style=\"font-size: 1.17em;\"><strong>h</strong></span>ea<span style=\"font-size: 1.17em;\"><strong>d</strong></span>     ה/ח/כ",
+    "expansion": "תתבוננו על הדמיון המופלא של המילים. וכי האנגלים הקדומים דיברו עברית.",
+    "beginner": ""
   },
   {
     "id": 66,
@@ -1764,9 +1777,27 @@ const dictionaryData = [
         "english_plain": "social"
       }
     ],
-    "decoding": "a-(s)<span style=\"font-size: 1.17em;\"><strong>soci</strong></span>-ation    <strong>קש</strong>ר   ש/ס<br>a-(s)<strong>sum</strong>e   <strong>שם</strong>",
-    "expansion": "אם באנו לזכור את המילה מספיק רק לשים לב שמילה כבר בשימוש בשפה המדוברת בארץ, כמו עובדת סוציאלית או אסוציאציה.<br>אם באנו לתור אחרי שורשה, נאמר שהכל נעוץ במילה <span style=\"font-size: 1.17em;\"><strong>קש</strong></span>ר, ר נעלמת כדרכם של האנגלים לאבד אות זו מן ההגייה, ש מתחלפת ב-ס, נהפך סדר של האותיות, קיבלנו מילה  a-(s)<span style=\"font-size: 1.17em;\"><strong>soci</strong></span>-ation.<br>(אני מתעלם מזה שהגייתה של c כאן הינו ס).    מעניין של <strong>קשר</strong> נגזרים שאר הוראות הנובעים משורש זה כמו <strong>איגוד וחברה</strong> שזה בעצם הת<strong>קשר</strong>ות אנשים ביחד.<br>הניח, שיער<br>הנחה, השערה<br>קשה לא לראות קשר בין לה<strong>ניח</strong> ובין ל<strong>שים</strong>.",
+    "decoding": "a-(s)<span style=\"font-size: 1.17em;\"><strong>soci</strong></span>-ation    <strong>קש</strong>ר   ש/ס",
+    "expansion": "אם באנו לזכור את המילה מספיק רק לשים לב שמילה כבר בשימוש בשפה המדוברת בארץ, כמו עובדת סוציאלית או אסוציאציה.<br>אם באנו לתור אחרי שורשה, נאמר שהכל נעוץ במילה <span style=\"font-size: 1.17em;\"><strong>קש</strong></span>ר, ר נעלמת כדרכם של האנגלים לאבד אות זו מן ההגייה, ש מתחלפת ב-ס, נהפך סדר של האותיות, קיבלנו מילה  a-(s)<span style=\"font-size: 1.17em;\"><strong>soci</strong></span>-ation.<br>(אני מתעלם מזה שהגייתה של c כאן הינו ס).    מעניין של <strong>קשר</strong> נגזרים שאר הוראות הנובעים משורש זה כמו <strong>איגוד וחברה</strong> שזה בעצם הת<strong>קשר</strong>ות אנשים ביחד.",
     "beginner": "<strong>מבנה המילה והשורש:</strong><br>השורש soci מזכיר את המילה 'קשר' (לאחר נשירת האות ר', וחילוף ס/ש).<br><strong>התפתחות המשמעות:</strong><br>חיבור בין אנשים הוא יצירת 'קשר' הדדי ביניהם. זהו הבסיס לכל איגוד, ארגון וחברה סוציאלית."
+  },
+  {
+    "id": 1423,
+    "pairs": [
+      {
+        "translation": "הניח, שיער",
+        "english": "assume",
+        "english_plain": "assume"
+      },
+      {
+        "translation": "הנחה, השערה",
+        "english": "assumption",
+        "english_plain": "assumption"
+      }
+    ],
+    "decoding": "a-(s)<strong>sum</strong>e   <strong>שם</strong>",
+    "expansion": "קשה לא לראות קשר בין לה<strong>ניח</strong> ובין ל<strong>שים</strong>.",
+    "beginner": ""
   },
   {
     "id": 116,
@@ -2809,7 +2840,13 @@ const dictionaryData = [
   },
   {
     "id": 184,
-    "pairs": [],
+    "pairs": [
+      {
+        "translation": "",
+        "english": "poison",
+        "english_plain": "poison"
+      }
+    ],
     "decoding": "מ<span style=\"font-size: 1.17em;\"><strong>פע</strong></span>פע מא<span style=\"font-size: 1.17em;\"><strong>פס</strong></span> והלך (<strong>פס</strong>ע) האדם",
     "expansion": "תבחרו איזה קישור יותר נח לכם, הארס הוא מ<span style=\"font-size: 1.17em;\"><strong>פע</strong></span>פע בכל הגוף ( <strong>po</strong>i-s-on), משאיר א<strong>פס</strong> חיים, ואז הלך האדם (פסע pass on)",
     "beginner": "<strong>מבנה המילה והשורש:</strong><br>השורש מזכיר את השורש העברי פ.ע.פ.ע (מפעפע) או פ.ס.ע (pass on - חלף והלך).<br><strong>התפתחות המשמעות:</strong><br>ארס הוא חומר המפעפע ומתפשט בכל הגוף עד שהוא מאפס את החיים, ואז האדם מסתלק והולך (פוסע/חולף). מכאן המשמעות של רעל."
@@ -5687,7 +5724,13 @@ const dictionaryData = [
   },
   {
     "id": 357,
-    "pairs": [],
+    "pairs": [
+      {
+        "translation": "",
+        "english": "wall",
+        "english_plain": "wall"
+      }
+    ],
     "decoding": "",
     "expansion": "סימן: זה קיר <span style=\"font-size: 1.33em;\"><strong>ול</strong></span>א יעבור",
     "beginner": "<strong>מבנה המילה והשורש:</strong><br>ביטוי זה משמש כסימן או כותרת לאורך הרשימה המקורית.<br><strong>התפתחות המשמעות:</strong><br>הסימן 'זה קיר ולא יעבור' משמש כדימוי למשהו מוחלט, קבוע וברור שלא ניתן לערעור - בדיוק כמו הכללים והקשרים שנקבעו בין השפות."
@@ -8031,6 +8074,11 @@ const dictionaryData = [
         "translation": "לוחם, מנצח",
         "english": "champion",
         "english_plain": "champion"
+      },
+      {
+        "translation": "",
+        "english": "championship",
+        "english_plain": "championship"
       }
     ],
     "decoding": "champion   קם לבסוף כלומר נשאר עומד הוא המנצח.   k/ch",
@@ -8057,6 +8105,11 @@ const dictionaryData = [
         "translation": "שינוי, חליפין",
         "english": "change",
         "english_plain": "change"
+      },
+      {
+        "translation": "",
+        "english": "changing",
+        "english_plain": "changing"
       }
     ],
     "decoding": "chan-ge  ch/sh  שינוי",
@@ -9004,6 +9057,16 @@ const dictionaryData = [
         "translation": "תחרות, מלחמת קיום",
         "english": "competition",
         "english_plain": "competition"
+      },
+      {
+        "translation": "",
+        "english": "competitive",
+        "english_plain": "competitive"
+      },
+      {
+        "translation": "",
+        "english": "competitor",
+        "english_plain": "competitor"
       }
     ],
     "decoding": "com-pete  ב/פ  חבט",
@@ -10434,6 +10497,11 @@ const dictionaryData = [
         "translation": "תלוי ב.., מותנה",
         "english": "dependent",
         "english_plain": "dependent"
+      },
+      {
+        "translation": "",
+        "english": "depending",
+        "english_plain": "depending"
       }
     ],
     "decoding": "de-pen-d pin",
@@ -14174,6 +14242,11 @@ const dictionaryData = [
         "translation": "גדול, עצום",
         "english": "great",
         "english_plain": "great"
+      },
+      {
+        "translation": "",
+        "english": "greatest",
+        "english_plain": "greatest"
       }
     ],
     "decoding": "=greatגדול ע''י חילוף ד/ט ל/ר וחילוף סדר אותיות",
@@ -14308,6 +14381,11 @@ const dictionaryData = [
         "translation": "גידל, הרבה",
         "english": "grow",
         "english_plain": "grow"
+      },
+      {
+        "translation": "",
+        "english": "growing",
+        "english_plain": "growing"
       },
       {
         "translation": "גידול, התפתחות",
@@ -15893,6 +15971,11 @@ const dictionaryData = [
         "english_plain": "increase"
       },
       {
+        "translation": "",
+        "english": "increased",
+        "english_plain": "increased"
+      },
+      {
         "translation": "גדל והולך",
         "english": "increasing",
         "english_plain": "increasing"
@@ -17202,6 +17285,16 @@ const dictionaryData = [
         "translation": "גבול",
         "english": "limit",
         "english_plain": "limit"
+      },
+      {
+        "translation": "",
+        "english": "limitation",
+        "english_plain": "limitation"
+      },
+      {
+        "translation": "",
+        "english": "limited",
+        "english_plain": "limited"
       }
     ],
     "decoding": "lim-it  ראה line",
@@ -17520,6 +17613,11 @@ const dictionaryData = [
         "translation": "יוצר",
         "english": "maker",
         "english_plain": "maker"
+      },
+      {
+        "translation": "",
+        "english": "makeup",
+        "english_plain": "makeup"
       }
     ],
     "decoding": "הקים קרוב ליצר",
@@ -17644,6 +17742,11 @@ const dictionaryData = [
         "translation": "שוק",
         "english": "market",
         "english_plain": "market"
+      },
+      {
+        "translation": "",
+        "english": "marketing",
+        "english_plain": "marketing"
       },
       {
         "translation": "שוק",
@@ -18511,6 +18614,21 @@ const dictionaryData = [
         "translation": "מוזה (ממתולוגיה היוונית אלה של נגינה)",
         "english": "muse",
         "english_plain": "muse"
+      },
+      {
+        "translation": "",
+        "english": "music",
+        "english_plain": "music"
+      },
+      {
+        "translation": "",
+        "english": "musical",
+        "english_plain": "musical"
+      },
+      {
+        "translation": "",
+        "english": "musician",
+        "english_plain": "musician"
       }
     ],
     "decoding": "",
@@ -19296,6 +19414,11 @@ const dictionaryData = [
         "translation": "פעל,ניתח",
         "english": "operate",
         "english_plain": "operate"
+      },
+      {
+        "translation": "",
+        "english": "operating",
+        "english_plain": "operating"
       },
       {
         "translation": "פעולה,ניתוח",
@@ -20568,6 +20691,11 @@ const dictionaryData = [
         "translation": "הציע",
         "english": "propose",
         "english_plain": "propose"
+      },
+      {
+        "translation": "",
+        "english": "proposed",
+        "english_plain": "proposed"
       }
     ],
     "decoding": "pro-poseכדי לתפוס",
@@ -21197,6 +21325,11 @@ const dictionaryData = [
         "translation": "רץ, מיהר",
         "english": "run",
         "english_plain": "run"
+      },
+      {
+        "translation": "",
+        "english": "running",
+        "english_plain": "running"
       }
     ],
     "decoding": "נ/מ וסדר הפוך <span style=\"font-size: 1.17em;\">מיהר</span>",
@@ -22351,6 +22484,11 @@ const dictionaryData = [
         "translation": "הפעלה",
         "english": "working",
         "english_plain": "working"
+      },
+      {
+        "translation": "",
+        "english": "works",
+        "english_plain": "works"
       }
     ],
     "decoding": "work פ/ב ל/ר ק/ח פלחן",
